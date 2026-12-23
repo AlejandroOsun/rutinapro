@@ -1,0 +1,1 @@
+ALTER TABLE `personal_routines` ADD `progression` json NOT NULL;
